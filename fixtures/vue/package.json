@@ -6,6 +6,6 @@
     "@vue/compiler-sfc": "3.5.47",
     "typescript": "5.9.3",
     "vue": "3.5.45",
-    "vue-router": "5.6.1"
+    "vue-router": "5.7.6"
   }
 }
