@@ -5,7 +5,7 @@
   "devDependencies": {
     "@vue/compiler-sfc": "3.5.47",
     "typescript": "5.9.3",
-    "vue": "3.5.45",
+    "vue": "3.5.48",
     "vue-router": "5.6.1"
   }
 }
